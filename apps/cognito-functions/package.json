@@ -25,7 +25,7 @@
     "html-minifier-next": "^5.1.7",
     "jest": "^29.7.0",
     "jest-mock-extended": "^3.0.7",
-    "mjml": "^4.15.3",
+    "mjml": "^5.4.1",
     "rimraf": "^6.1.2",
     "ts-jest": "^29.4.6",
     "ts-node": "^10.9.2",
